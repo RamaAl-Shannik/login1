@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <style>
+        .main {
+            width: 100vw;
+            height: 100vh;
+            background-image: url(purple.png);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+            box-sizing: border-box;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        .login-form {
+            width: 300px;
+            height: 400px;
+            background-color: rgb(250, 250, 250, .6);
+            padding: 0px 20px;
+            border-radius: 25px;
+            text-align: center;
+
+        }
+        input[type="text"]{
+            padding:15px 7px;
+            margin: 10px 0px;
+            width: 95%;
+            border-radius: 5px;
+            background-color: rgb(250, 250, 250, .6);
+            border: none;
+            outline: none;
+            
+        }
+        input[type="password"]{
+            padding:15px 7px;
+            margin: 5px 0px;
+            width: 95%;
+            background-color: rgb(250, 250, 250, .6);
+            border: none;
+            outline: none;
+            border-radius: 5px;
+            text-align: left;
+        }
+        button{color: white;
+        background-color: rgb(171, 82, 171);
+        padding:15px 75px;
+        width: 100%;
+        margin-top: 25px;  
+    }
+    #checkbox{
+        text-align: left;
+        margin-top: 20px;
+    }
+    .remember{
+        display: flex;
+        justify-content: space-between;
+        align-items: row;
+    }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="login-form">
+            <h1 style="margin-top: 50px; margin-bottom: 35px;">Account Login</h1>
+           <input type="text" placeholder="UserName">
+           <input type="password" placeholder="Password">
+           <button>LOGIN</button>
+           <div class="remember">
+
+           
+           <div id="checkbox">
+           <input type="checkbox">
+           <span>remember me</span>
+           </div>
+           <a href="#" style="text-decoration: none; margin-top: 20px;">Forget Password?</a>
+        </div>
+    </div>
+    </div>
+
+</body>
+
+</html>
